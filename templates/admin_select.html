@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>SAMADHAN – Admin Login</title>
+    <style>
+      body {
+        background-color: #f4f6f9;
+        font-family: Arial, sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+      }
+      .card {
+        background: #fff;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        padding: 40px;
+        text-align: center;
+      }
+      h2 {
+        color: #333;
+      }
+      select, button {
+        margin-top: 15px;
+        padding: 10px;
+        width: 250px;
+        font-size: 16px;
+      }
+      button {
+        background-color: #0066cc;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+      button:hover {
+        background-color: #004c99;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h2>🏢 SAMADHAN Admin Portal</h2>
+      <form method="POST" action="/admin">
+        <p>Select your department:</p>
+        <select name="department" required>
+          {% for dept in departments %}
+          <option value="{{ dept }}">{{ dept }}</option>
+          {% endfor %}
+        </select><br>
+        <button type="submit">Open Dashboard</button>
+      </form>
+    </div>
+  </body>
+</html>

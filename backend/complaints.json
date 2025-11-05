@@ -1,0 +1,72 @@
+[
+  {
+    "id": "151a66c6",
+    "name": "s",
+    "text": "s",
+    "department": "General",
+    "severity": "Medium",
+    "status": "Submitted",
+    "image": "uploads\\151a66c6.jpg",
+    "timestamp": "2025-11-05 00:32:28",
+    "comments": []
+  },
+  {
+    "id": "f305e3d4",
+    "name": "dhairya",
+    "text": "electricity gone",
+    "department": "Electricity",
+    "severity": "High",
+    "status": "Resolved",
+    "image": "uploads\\f305e3d4.jpg",
+    "timestamp": "2025-11-05 00:33:02",
+    "comments": [
+      "thanks for your request its fixed",
+      "thanks for your request its fixed",
+      "thanks for your request its fixed"
+    ]
+  },
+  {
+    "id": "f6bc3f02",
+    "name": "d",
+    "text": "d",
+    "department": "General",
+    "severity": "Medium",
+    "status": "Submitted",
+    "image": "uploads\\f6bc3f02.jpg",
+    "timestamp": "2025-11-05 00:51:24",
+    "comments": []
+  },
+  {
+    "id": "ea3a9332",
+    "name": "hi",
+    "text": "elecrtidcity",
+    "department": "Electricity",
+    "severity": "Medium",
+    "status": "Submitted",
+    "image": null,
+    "timestamp": "2025-11-05 00:55:06",
+    "comments": []
+  },
+  {
+    "id": "f03855dd",
+    "name": "hi",
+    "text": "elecrtidcity",
+    "department": "Electricity",
+    "severity": "Medium",
+    "status": "Submitted",
+    "image": null,
+    "timestamp": "2025-11-05 00:55:15",
+    "comments": []
+  },
+  {
+    "id": "78455816",
+    "name": "saksham",
+    "text": "help me im under the waterr",
+    "department": "Water",
+    "severity": "High",
+    "status": "Submitted",
+    "image": "uploads\\78455816.jpg",
+    "timestamp": "2025-11-05 00:58:17",
+    "comments": []
+  }
+]

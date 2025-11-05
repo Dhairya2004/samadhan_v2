@@ -1,0 +1,168 @@
+[
+  {
+    "department": "Roads",
+    "agency": "Jaipur Development Authority (JDA)",
+    "office": "JDA Zone 1 Office – Bassi",
+    "lat": 26.862,
+    "lon": 75.940,
+    "radius_km": 12
+  },
+  {
+    "department": "Roads",
+    "agency": "Jaipur Development Authority (JDA)",
+    "office": "JDA Zone 2 Office – Lal Kothi",
+    "lat": 26.893,
+    "lon": 75.804,
+    "radius_km": 10
+  },
+  {
+    "department": "Roads",
+    "agency": "Jaipur Development Authority (JDA)",
+    "office": "JDA Zone 3 Office – Vaishali Nagar",
+    "lat": 26.904,
+    "lon": 75.742,
+    "radius_km": 10
+  },
+  {
+    "department": "Roads",
+    "agency": "Jaipur Development Authority (JDA)",
+    "office": "JDA Zone 4 Office – Jagatpura",
+    "lat": 26.833,
+    "lon": 75.843,
+    "radius_km": 10
+  },
+
+  {
+    "department": "Electricity",
+    "agency": "Jaipur Vidyut Vitran Nigam Ltd (JVVNL)",
+    "office": "JVVNL Division – Malviya Nagar",
+    "lat": 26.847,
+    "lon": 75.815,
+    "radius_km": 8
+  },
+  {
+    "department": "Electricity",
+    "agency": "Jaipur Vidyut Vitran Nigam Ltd (JVVNL)",
+    "office": "JVVNL Division – Mansarovar",
+    "lat": 26.859,
+    "lon": 75.769,
+    "radius_km": 8
+  },
+  {
+    "department": "Electricity",
+    "agency": "Jaipur Vidyut Vitran Nigam Ltd (JVVNL)",
+    "office": "JVVNL Division – Vaishali Nagar",
+    "lat": 26.905,
+    "lon": 75.742,
+    "radius_km": 8
+  },
+  {
+    "department": "Electricity",
+    "agency": "Jaipur Vidyut Vitran Nigam Ltd (JVVNL)",
+    "office": "JVVNL Division – Adarsh Nagar",
+    "lat": 26.903,
+    "lon": 75.834,
+    "radius_km": 8
+  },
+
+  {
+    "department": "Water",
+    "agency": "Public Health Engineering Department (PHED)",
+    "office": "PHED Sub-Division – Civil Lines",
+    "lat": 26.912,
+    "lon": 75.788,
+    "radius_km": 8
+  },
+  {
+    "department": "Water",
+    "agency": "Public Health Engineering Department (PHED)",
+    "office": "PHED Sub-Division – Mansarovar",
+    "lat": 26.861,
+    "lon": 75.763,
+    "radius_km": 8
+  },
+  {
+    "department": "Water",
+    "agency": "Public Health Engineering Department (PHED)",
+    "office": "PHED Sub-Division – Malviya Nagar",
+    "lat": 26.848,
+    "lon": 75.817,
+    "radius_km": 8
+  },
+
+  {
+    "department": "Sanitation",
+    "agency": "Jaipur Municipal Corporation (Greater)",
+    "office": "JMC Greater – Mansarovar Ward Office",
+    "lat": 26.868,
+    "lon": 75.762,
+    "radius_km": 6
+  },
+  {
+    "department": "Sanitation",
+    "agency": "Jaipur Municipal Corporation (Heritage)",
+    "office": "JMC Heritage – Johri Bazaar Office",
+    "lat": 26.918,
+    "lon": 75.820,
+    "radius_km": 6
+  },
+  {
+    "department": "Sanitation",
+    "agency": "Jaipur Municipal Corporation (Greater)",
+    "office": "JMC Greater – Vaishali Nagar Ward Office",
+    "lat": 26.904,
+    "lon": 75.742,
+    "radius_km": 6
+  },
+
+  {
+    "department": "Gas",
+    "agency": "Indane Gas (Indian Oil)",
+    "office": "Adarsh Nagar Distributor",
+    "lat": 26.901,
+    "lon": 75.826,
+    "radius_km": 6
+  },
+  {
+    "department": "Gas",
+    "agency": "HP Gas (HPCL)",
+    "office": "Vaishali Nagar Dealer",
+    "lat": 26.905,
+    "lon": 75.737,
+    "radius_km": 6
+  },
+  {
+    "department": "Gas",
+    "agency": "Bharat Gas (BPCL)",
+    "office": "Malviya Nagar Agency",
+    "lat": 26.845,
+    "lon": 75.811,
+    "radius_km": 6
+  },
+
+  {
+    "department": "Emergency",
+    "agency": "Rajasthan Fire Services",
+    "office": "Lal Kothi Fire Station",
+    "lat": 26.894,
+    "lon": 75.799,
+    "radius_km": 10
+  },
+  {
+    "department": "Emergency",
+    "agency": "Rajasthan Fire Services",
+    "office": "Vaishali Nagar Fire Station",
+    "lat": 26.904,
+    "lon": 75.742,
+    "radius_km": 10
+  },
+
+  {
+    "department": "General",
+    "agency": "Jaipur Collectorate",
+    "office": "District Collector Office – Bani Park",
+    "lat": 26.934,
+    "lon": 75.799,
+    "radius_km": 15
+  }
+]
